@@ -33982,3 +33982,4 @@ Xiaomi Pad 8 Pro 8/256 WiFi 11.2 Blue = xiaomipad8problue8/256
 UL 4 Natural / Desert Alpine Loop L = awultra4Natural/DesertAlpineLoopL
 18 Pro 2TB Burgundy eSim = iphone18proburgundy2048esim
 18 Pro 2TB Silver 1Sim+eSim = iphone18prosilver2048
+A56 8/256 Light Gray = a56gray8/256
