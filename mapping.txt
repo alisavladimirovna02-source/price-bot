@@ -33983,3 +33983,4 @@ UL 4 Natural / Desert Alpine Loop L = awultra4Natural/DesertAlpineLoopL
 18 Pro 2TB Burgundy eSim = iphone18proburgundy2048esim
 18 Pro 2TB Silver 1Sim+eSim = iphone18prosilver2048
 A56 8/256 Light Gray = a56gray8/256
+Z Flip 8 12/256GB F776B Graphite = ZFlip8graphite12/256
