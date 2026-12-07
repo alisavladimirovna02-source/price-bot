@@ -33980,3 +33980,4 @@ iPad Pro 13 M5 2025 2TB NanoTexture Glass LTE Black = ipad13prom5black2tbcell/na
 AIR 11 M4 128 Blue WiFi = ipadair11m4blue128
 Xiaomi Pad 8 Pro 8/256 WiFi 11.2 Blue = xiaomipad8problue8/256
 UL 4 Natural / Desert Alpine Loop L = awultra4Natural/DesertAlpineLoopL
+18 Pro 2TB Burgundy eSim = iphone18proburgundy2048esim
